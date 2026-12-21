@@ -10,19 +10,19 @@ AP Calculus AB
 
 AP Calculus BC
 
-AP Psychology
-
-AP Physics C: Mechanics
-
 AP English Language & Composition
 
 AP English Literature & Composition
 
+AP Macroeconomics
+
 AP Microeconomics
 
-AP United States Government and Politics
+AP Psychology
 
-AP Macroeconomics
+AP Physics C: Mechanics
+
+AP United States Government and Politics
 
 ![DJ1A9724](https://user-images.githubusercontent.com/19508013/169333446-3d3c0c70-2381-479f-add4-5d911f4bf546.jpeg)
 
